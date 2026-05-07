@@ -1,0 +1,11 @@
+﻿firstname;lastname;totalprice;depositpaid;checkin;checkout;additionalneeds
+James;Sterling;275;true;2026-06-01;2026-06-06;Breakfast and Parking
+Elena;Rodriguez;450;true;2026-06-12;2026-06-15;Late check-out
+Marcus;Chen;150;true;2026-07-04;2026-07-06;Extra towels and Mini-bar
+Sarah;Jenkins;950;true;2026-08-20;2026-08-28;Sea view room, Balcony
+Oliver;Smith;310;true;2026-09-10;2026-09-13;Airport shuttle
+Amara;Okafor;600;true;2026-10-05;2026-10-10;Vegetarian meals, High floor
+Liam;Gallagher;215;true;2026-11-15;2026-11-18;Pet friendly
+Sophia;Rossi;1250;true;2026-12-22;2026-12-30;Champagne and Flowers
+Hiroshi;Tanaka;400;true;2027-01-10;2027-01-14;Quiet room, Desk lamp
+Chloe;Lefebvre;350;true;2027-02-14;2027-02-17;Spa access, All-inclusive

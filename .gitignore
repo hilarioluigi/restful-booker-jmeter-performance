@@ -1,0 +1,8 @@
+# Ignore JMeter log file
+jmeter.log
+
+# Ignore all result data in the raw folder
+results/raw/*.jtl
+
+# Ignore all generated HTML report files
+results/reports/*

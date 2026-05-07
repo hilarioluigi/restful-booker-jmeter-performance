@@ -34,3 +34,9 @@ jobs:
           -e -o results/reports/test_$(date +%Y%m%d_%H%M%S) \
           -Jusername=$AUTH_USER \
           -Jpassword=$AUTH_PASS
+      - name: Upload Results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jmeter-performance-results
+          path: results/
